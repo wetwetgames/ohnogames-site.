@@ -28,8 +28,8 @@ window.SITE = {
 	formspreeId: "",
 
 	// Links (leave "" to hide the button / icon).
-	steamUrl: "",
-	youtubeUrl: "",
+	steamUrl: "https://store.steampowered.com/app/5569490/DJT_Don_the_Jurassic_Tyrant/",
+	youtubeUrl: "https://youtu.be/QjUUVGZfv1Q",
 	xUrl: "",
 	discordUrl: "",
 
